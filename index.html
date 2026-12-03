@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certificate Check - Webdox Computer Institute</title>
+
+    <link rel="icon" href="https://thewebdox.com/wp-content/uploads/2024/02/cropped-webdox-logo-1.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.7;
+            color: #666;
+            background: #fff;
+        }
+
+        header {
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+        }
+
+        .navbar {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            min-height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .logo {
+            width: 240px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover, nav a.active {
+            color: #2271b1;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1080px;
+            margin: 50px auto 70px;
+        }
+
+        h1 {
+            font-size: 30px;
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        .cv-frontend-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .cv-frontend-title {
+            color: #1d2327;
+            text-align: center;
+            font-size: 26px;
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+
+        .cv-frontend-form {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .cv-frontend-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2c3338;
+        }
+
+        .cv-frontend-input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #dcdcde;
+            border-radius: 4px;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .cv-frontend-btn {
+            width: 100%;
+            background: #2271b1;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .cv-frontend-btn:hover {
+            background: #135e96;
+        }
+
+        footer {
+            background: #222;
+            color: #ddd;
+            padding: 40px 20px;
+        }
+
+        .footer-container {
+            max-width: 1080px;
+            margin: auto;
+        }
+
+        footer h3 {
+            color: white;
+        }
+
+        footer a {
+            color: #ddd;
+            text-decoration: none;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #444;
+            margin-top: 30px;
+            padding-top: 20px;
+        }
+
+        @media(max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                padding: 20px 0;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .logo {
+                width: 200px;
+            }
+
+            .container {
+                width: 92%;
+                margin: 30px auto;
+            }
+
+            .cv-frontend-container {
+                padding: 15px;
+            }
+
+            .cv-frontend-form {
+                padding: 18px;
+            }
+
+            .cv-frontend-title {
+                font-size: 22px;
+            }
+        }
+        .cv-frontend-result {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.cv-student-details h3 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #333;
+    margin: 0 0 15px;
+}
+
+.cv-student-detail-row {
+    display: flex;
+    border-bottom: 1px solid #dcdcde;
+    padding: 12px 0;
+}
+
+.cv-detail-label {
+    font-weight: 600;
+    width: 150px;
+    flex-shrink: 0;
+    color: #2c3338;
+}
+
+.cv-detail-value {
+    flex: 1;
+    color: #3c434a;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .cv-student-detail-row {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+            <a href="https://thewebdox.com/">
+                <img class="logo"
+                     src="https://thewebdox.com/wp-content/uploads/2024/11/webdox-logo-1-1.png.webp"
+                     alt="Webdox Computer Institute">
+            </a>
+
+            <nav>
+                <a href="https://thewebdox.com/">Home</a>
+                <a href="https://thewebdox.com/about-us-best-seo-company-in-jalandhar/">About Us</a>
+                <a href="#" class="active">Certificate Check</a>
+                <a href="https://thewebdox.com/blog/">Blog</a>
+                <a href="https://thewebdox.com/contact-us/">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <h1>Certificate Check</h1>
+
+        <div class="cv-frontend-container">
+
+            <h2 class="cv-frontend-title">
+                Student Certificate Verification
+            </h2>
+
+            <div class="cv-frontend-form">
+
+                <form action="https://thewebdox.com/certificate-check/" method="GET">
+
+                    <label class="cv-frontend-label" for="ref">
+                        Enter Reference ID:
+                    </label>
+
+                    <input
+                        class="cv-frontend-input"
+                        type="text"
+                        id="ref"
+                        name="ref"
+                        value="WCI-2971781930026"
+                        placeholder="e.g., STU-12345"
+                        required
+                    >
+
+                </form>
+
+            </div>
+            <div class="cv-frontend-result">
+
+    <div class="cv-student-details">
+
+        <h3>Student Details:</h3>
+
+        <div class="cv-student-detail-row">
+            <span class="cv-detail-label">Reference ID:</span>
+            <span class="cv-detail-value">WCI-2971781930026</span>
+        </div>
+
+        <div class="cv-student-detail-row">
+            <span class="cv-detail-label">Name:</span>
+            <span class="cv-detail-value">Saksham Dube</span>
+        </div>
+
+        <div class="cv-student-detail-row">
+            <span class="cv-detail-label">Address:</span>
+            <span class="cv-detail-value">
+                44 Kamal Vihar, Surya Enclave, Jalandhar, Punjab
+            </span>
+        </div>
+
+        <div class="cv-student-detail-row">
+            <span class="cv-detail-label">Course:</span>
+            <span class="cv-detail-value">Core Python Full Stack</span>
+        </div>
+
+        <div class="cv-student-detail-row">
+            <span class="cv-detail-label">Duration:</span>
+            <span class="cv-detail-value">
+                01 / June / 2026 to 16 / July / 2026
+            </span>
+        </div>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+
+            <h3>Webdox Infotech (OPC) PVT. LTD.</h3>
+
+            <p>
+                Webdox Computer Institute, Jalandhar, Punjab, India.
+            </p>
+
+            <a href="https://thewebdox.com/contact-us/">
+                Contact Us
+            </a>
+
+            <div class="copyright">
+                © 2026 Webdox Infotech (OPC) Pvt. Ltd.
+                All Rights Reserved.
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+        if (params.has("ref")) {
+            document.getElementById("ref").value = params.get("ref");
+        }
+    </script>
+
+</body>
+</html>
